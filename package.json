@@ -5,17 +5,22 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "remotion:studio": "npx remotion studio",
+    "remotion:render": "npx remotion render MyVideo out/video.mp4"
   },
   "dependencies": {
+    "@clerk/nextjs": "^4.31.8",
+    "@remotion/cli": "^4.0.423",
+    "@remotion/player": "^4.0.423",
+    "autoprefixer": "^10.4.0",
+    "axios": "^1.4.0",
     "next": "14.2.25",
+    "postcss": "^8.4.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "tailwindcss": "^3.3.0",
-    "autoprefixer": "^10.4.0",
-    "postcss": "^8.4.0",
-    "@clerk/nextjs": "^4.31.8",
+    "remotion": "^4.0.423",
     "stripe": "^12.0.0",
-    "axios": "^1.4.0"
+    "tailwindcss": "^3.3.0"
   }
 }
